@@ -1,0 +1,335 @@
+    .nav-item:hover{
+border: 2px  #000 solid;
+    }
+    .fixed-background {
+       
+        background-image: url('../img/top-view-fast-food-mix-mozzarella.jpg');
+        background-attachment: fixed;
+        background-size: cover; 
+      
+        background-repeat: no-repeat; 
+        min-height: 50vh; 
+    }
+      .card-custom {
+
+            color: #000000;
+            border-radius: 20px;
+            overflow: hidden;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+     
+            position: relative;
+      
+   background-color: transparent;
+         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+       
+        }
+          .card-custom::before {
+        content: ""; 
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+
+        background-image: url('../img/mohmad othman.jpg'); 
+        background-size: cover; 
+        background-position: center; 
+        opacity: 0.5; 
+        z-index: -2; 
+    }
+      .modifier-one::before{
+       background-image: url('../img/ahmad saer.jpg'); 
+      }
+        .modifier-two::before{
+       background-image: url('../img/omar ali.jpg') 
+      }
+       
+        .card-custom .card-header {
+            background-color: transparent;
+            border-bottom: none;
+            padding: 1.5rem 1rem 0;
+            color: #000000;
+            font-size: 0.9em;
+           
+       
+        }
+       .card-custom .card-header span {
+            display: block;
+            margin-top: 5px;
+            font-size: 0.8em;
+            color: #aaa;
+        }
+        .card-custom .profile-bg-image {
+            width: 100%;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+          
+            opacity: 0.6;
+            margin-top: 1rem;
+            
+        }
+        .card-custom .profile-image-circle {
+            width: 120px;
+            height: 130px;
+            border-radius: 50%;
+            border: 3px solid #fff;
+            position: absolute;
+            top: 50%;
+            left: 0%;
+           clip-path: ellipse(27% 35% at 50% 50%);
+            margin-top: 1rem;
+        }
+        .card-custom .card-body {
+            position: relative;
+            z-index: 1;
+            padding-top: 5rem;
+        }
+        .card-custom .card-title {
+            font-size: 1.25em;
+            font-weight: bold;
+            margin-bottom: 0.25rem;
+        }
+        .card-custom .card-text {
+            color: #ccc;
+            font-size: 0.9em;
+        }
+          .podcast-card {
+            background-color: #fff;
+            border-radius: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+        }
+
+          .podcast-content {
+            padding: 2.5rem;
+            position: relative;
+        }
+        .podcast-image {
+            background-size: cover;
+            background-position: center;
+            border-top-right-radius: 20px;
+            border-bottom-right-radius: 20px;
+            min-height: 100%;
+clip-path: polygon(0 0, 98% 0, 98% 100%, 18% 100%);
+}
+@media (max-width:1000px) {
+ .podcast-image{
+    clip-path: none;
+ }    
+}
+ .podcast-image:hover{
+    transform: scale(1.1);
+ }
+ .podcast-image1 {
+            background-size: cover;
+            background-position: center;
+            border-top-right-radius: 20px;
+            border-bottom-right-radius: 20px;
+            min-height: 100%;
+clip-path: polygon(3% 0, 99% 0, 85% 100%, 3% 99%);
+}
+@media (max-width:1000px) {
+ .podcast-image1{
+    clip-path: none;
+ }    
+}
+ .podcast-image1:hover{
+    transform: scale(1.1);
+ }
+        .social-icons {
+            position: fixed;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+         
+        
+            gap: 10px;
+            padding: 10px;
+        
+            border-radius: 10px 0 0 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .social-icons a{
+     
+            text-align: center;
+            
+        }
+        .social-icons a i{
+margin-top: 10px;
+
+       background-color: #ffc107;
+font-size: 50px;
+  
+
+        }
+        .navbar{
+
+             position: fixed;
+             top:0;
+         width: 100%;
+            z-index: 10;  
+
+        }
+
+.social-icons a {
+            color: #555;
+            font-size: 1.5rem;
+            text-decoration: none;
+            transition: color 0.3s;
+                opacity: 0.6;
+        }
+        .social-icons a:hover {
+            color: #000;
+                opacity: 1;
+        }
+        .btn-custom1 {
+            background-color: #343a40;
+            color: #fff;
+            border-radius: 50px;
+            padding: 0.5rem 1.5rem;
+        }
+        .btn-custom1 i {
+            margin-right: 8px;
+        }
+              .card-custom1 {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+            text-align: center;
+            width: 250px;
+            border:1px #ffc107 solid ;
+        }
+        .card-custom1 .card-header1 {
+            background-color: transparent;
+            border-bottom: none;
+            padding: 1rem 0;
+            font-weight: bold;
+            color: #333;
+        }
+        .card-custom1 .card-body1 {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+           
+        }
+        .card-custom1 .card-body1 img {
+            width: 100px; 
+            height: 100px;
+            margin-bottom: 1.5rem;
+        }
+
+   .footer-bg {
+            background-color: #feffff; 
+            color: #ccc;
+        }
+        .footer-heading {
+            font-size: 1.25rem;
+            font-weight: bold;
+        }
+        .footer-link {
+            color: #ffc107; 
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .footer-link:hover {
+            color: #fff;
+            cursor: pointer;
+        }
+        .footer-logo {
+            width: 70px;
+            margin-bottom: 0.5rem;
+        }
+   .sub-footer {
+            background-color: #2b3035; 
+            color: #888;
+            padding: 1rem;
+            text-align: center;
+          
+        }
+       
+ .card-inmation::after{
+     position: absolute;
+     width: 0;
+     height: 0;
+     content: "";
+     top: 0;
+     left: 0;
+ background-color: rgb(208, 172, 114);
+ opacity: 0;
+ 
+ }
+ .card-inmation:hover::after{
+     width: 100%;
+     height: 100%;
+     opacity: 0.4;
+     transition: 1s;
+ }
+ .card-inmation::before{
+     position: absolute;
+     width: 0;
+     height: 0;
+     content: "";
+     bottom: 0;
+     right:  0;
+ background-color: rgb(208, 172, 114);
+
+ opacity: 0;
+ 
+ }
+ .card-inmation:hover::before{
+     width: 100%;
+     height: 100%;
+     opacity: 0.4;
+     transition: 1s;
+ }
+#centeredAlert {
+  position: fixed; 
+  top: 25%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  z-index: 1050; 
+  display: none; 
+}
+#centeredAlert1 {
+  position: fixed;
+  top: 15%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  z-index: 1050; 
+  display: none;
+}
+#centeredAlert2 {
+  position: fixed; 
+  top: 15%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  z-index: 1050; 
+  display: none; 
+}
+#centeredAlert3 {
+  position: fixed; 
+  top: 15%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  z-index: 1050;
+  display: none; 
+}
+.card-custom:hover{
+    transform: scale(0.8);
+}
+.carousel-caption{
+    background-color:rgba(148, 131, 131, 0.6);
+border: 1px #ffc107 solid;
+
+}
+.card-custom1:hover{
+    transform: scale(1.1);
+}
